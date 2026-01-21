@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+downloads/
+*.log
+.git/
+.gitignore
+README.md
+ss*.png
+vercel.json
+.env
+.venv
+env/
+venv/
