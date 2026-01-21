@@ -14,3 +14,4 @@ vercel.json
 .venv
 env/
 venv/
+.railway/
